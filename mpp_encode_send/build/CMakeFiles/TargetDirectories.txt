@@ -1,0 +1,3 @@
+/home/alientek/Video Transmission/mpp_encode_send/build/CMakeFiles/rebuild_cache.dir
+/home/alientek/Video Transmission/mpp_encode_send/build/CMakeFiles/edit_cache.dir
+/home/alientek/Video Transmission/mpp_encode_send/build/CMakeFiles/mpp_encode_send.dir
